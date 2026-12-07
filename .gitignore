@@ -1,0 +1,10 @@
+node_modules/
+.env
+target/
+build/
+.DS_Store
+
+
+
+
+
